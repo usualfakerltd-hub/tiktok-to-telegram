@@ -111,6 +111,8 @@
     "3665533869541879277"
   ],
   "thestudyofwar": [
+    "4050763993517446756",
+    "4050205320437050226",
     "4050152259303778427",
     "4049981860800296741",
     "4049932309649737075",
@@ -408,9 +410,7 @@
     "3978517470478398874",
     "3978489361402355141",
     "3978103009130056852",
-    "3977739426021204573",
-    "3977690537432404551",
-    "3977475608141418788"
+    "3977739426021204573"
   ],
   "v.vatsko": [
     "4034618140523091373",
@@ -431,5 +431,18 @@
     "3952779875235363620",
     "3954698970135066284"
   ],
-  "_summary_pending": []
+  "_summary_pending": [
+    {
+      "id": "4050205320437050226",
+      "url": "https://www.instagram.com/p/Dg1OEewDCty/",
+      "caption": "Russian Offensive Campaign Assessment, December 11, 2026: Russia and Ukraine have agreed to a holiday ceasefire from December 31, 2026 through January 2, 2027.\n\nRussia and Ukraine have not agreed on other Christmas ceasefire dates, however. The Kremlin has continuously presented Ukraine and the autocephalous Orthodox Church of Ukraine, which celebrates Christmas on December 25, as schismatic ever since it received its Tomos of autocephaly from the Ecumenical Patriarchate of Constantinople in 2019, and is unlikely to accept Ukraine celebrating Christmas on a different date as it undermines the Kremlin’s ideological assertion that Russia and Ukraine are one nation.\n\nTo read more, tap the link and navigate to \"Publications.\"",
+      "queued": "2026-12-13T05:57:32.384026+00:00"
+    },
+    {
+      "id": "4050763993517446756",
+      "url": "https://www.instagram.com/p/Dg3NGPmjNZk/",
+      "caption": "Iran Update, December 12, 2026: Iran has likely continued to attack vessels in the Strait of Hormuz to reinforce its threat to commercial shipping and compel the United States to meet Iran’s maximalist demands.\n\nTo read the full update, tap the link in bio and navigate to \"Publications.\"\n\nOther Key Takeaways:\n\nThe Houthi movement struck the Yemeni Coast Guard Headquarters in Aden City, likely to degrade the Republic of Yemen Government’s maritime counter-smuggling capabilities by striking a Yemeni Coast Guard command-and-control center.\n\nSaudi air defenses intercepted two Houthi missiles and two drones over Riyadh and western Saudi Arabia on December 11.",
+      "queued": "2026-12-13T05:57:37.719892+00:00"
+    }
+  ]
 }
